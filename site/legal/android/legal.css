@@ -1,0 +1,27 @@
+:root {
+  color-scheme: light dark;
+  font: 100% / 1.65 system-ui, sans-serif;
+}
+
+body {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 0 1.25rem 4rem;
+  overflow-wrap: anywhere;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 1.25rem;
+  border-bottom: 1px solid GrayText;
+}
+
+main { margin-top: 2rem; }
+
+h1, h2, h3 { line-height: 1.25; }
+h1 { font-size: clamp(1.75rem, 5vw, 2.5rem); }
+h2 { margin-top: 2rem; font-size: 1.3rem; }
+h3 { margin-top: 1.5rem; font-size: 1.1rem; }
+.platform { font-weight: 600; }

@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["R93Z9MG29X.com.toolsafesolutions.asteria"],
+        "components": [
+          { "/": "/practice/i-have-time/" },
+          { "/": "/practice/i-have-time" }
+        ]
+      }
+    ]
+  }
+}
