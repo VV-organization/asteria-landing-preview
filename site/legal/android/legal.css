@@ -1,3 +1,5 @@
+@import url("../../page-arrival.css");
+
 :root {
   color-scheme: light dark;
   font: 100% / 1.65 system-ui, sans-serif;
@@ -28,3 +30,21 @@ h1 { font-size: clamp(1.5rem, 7.5vw, 1.75rem); }
 h2 { margin-top: 2rem; font-size: 1.3rem; }
 h3 { margin-top: 1.5rem; font-size: 1.1rem; }
 .platform { font-weight: 600; }
+
+.legal-table-scroll { overflow-x: auto; }
+.legal-table-scroll:focus-visible { outline: 2px solid LinkText; outline-offset: 2px; }
+.legal-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+.legal-table--wide { min-width: 30rem; }
+.legal-table th,
+.legal-table td {
+  border: 1px solid GrayText;
+  padding: 0.65rem 0.75rem;
+  text-align: start;
+  vertical-align: top;
+}
+.legal-table thead th { background: color-mix(in srgb, CanvasText 8%, Canvas); }

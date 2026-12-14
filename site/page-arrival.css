@@ -1,0 +1,14 @@
+/* A short introduction on standalone pages. Long documents remain readable while scrolling. */
+@media screen and (prefers-reduced-motion: no-preference) {
+  main h1, main > .platform, main > h1 + p, main > section:first-of-type,
+  .practice :is(.meta, .cover, blockquote), .content > .request-link {
+    animation: page-arrival 360ms cubic-bezier(.16, 1, .3, 1) backwards;
+  }
+  main > .platform, main > h1 + p, .practice .meta { animation-delay: 65ms; }
+  main > section:first-of-type, .practice :is(.cover, blockquote), .content > .request-link {
+    animation-delay: 110ms;
+  }
+  @keyframes page-arrival {
+    from { opacity: .55; transform: translateY(4px); }
+  }
+}
